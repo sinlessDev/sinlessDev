@@ -1,11 +1,31 @@
-# 💫 About Me:
-🔭 I’m currently working on meetciao.com<br>👯
+# Almaz
 
+I am a developer, who has set a goal to make the world a better place.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+📍 Astana, Kazakhstan
 
----
-[![](https://visitcount.itsvg.in/api?id=sinlessDev&icon=0&color=0)](https://visitcount.itsvg.in)
+## Links
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- [own.page/sinless](https://own.page/sinless)
+- 🎵 [Animal I Have Become — Three Days Grace](https://open.spotify.com/track/56sk7jBpZV0CD31G9hEU3b)
+
+## Current work
+
+- [Ciao](https://meetciao.com) — Rent and Host with Great People
+
+## Previous works
+
+- [Documentolog](https://documentolog.com/en)
+- [BI Group](https://bi.group)
+- [Surfaice](https://surfaice.pro) — AI that runs retail real estate
+
+## Mentorship & consulting
+
+- [ASAR](https://www.asar.social) — volunteer ecosystem
+- [Helmstead](https://helmstead.co) — Finance made simple for serious business
+
+## Projects
+
+- [Synthetic Respondents](https://www.synthetic-respondents.com)
+- [DSTLL](https://www.dstll.app) — Your Best Moments, Distilled
+- [SAP](https://www.sap.com)
