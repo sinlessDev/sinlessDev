@@ -15,8 +15,8 @@ I am a developer, who has set a goal to make the world a better place.
 
 ## Previous works
 
-- [Documentolog](https://documentolog.com/en)
-- [BI Group](https://bi.group)
+- [Documentolog](https://documentolog.com/en) — Sign contracts online
+- [BI Group](https://bi.group) — Real estate development and construction
 - [Surfaice](https://surfaice.pro) — AI that runs retail real estate
 
 ## Mentorship & consulting
@@ -26,9 +26,9 @@ I am a developer, who has set a goal to make the world a better place.
 
 ## Projects
 
-- [Synthetic Respondents](https://www.synthetic-respondents.com)
+- [Synthetic Respondents](https://www.synthetic-respondents.com) — AI research platform for synthetic focus groups
 - [DSTLL](https://www.dstll.app) — Your Best Moments, Distilled
-- [SAP](https://www.sap.com)
+- [SAP](https://www.sap.com) — Business applications and technology
 
 ## Tech stack
 
