@@ -4,11 +4,6 @@ I am a developer, who has set a goal to make the world a better place.
 
 📍 Astana, Kazakhstan
 
-## Links
-
-- [own.page/sinless](https://own.page/sinless)
-- 🎵 [Animal I Have Become — Three Days Grace](https://open.spotify.com/track/56sk7jBpZV0CD31G9hEU3b)
-
 ## Current work
 
 - [Ciao](https://meetciao.com) — Rent and Host with Great People
