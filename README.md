@@ -17,7 +17,6 @@ I am a developer, who has set a goal to make the world a better place.
 ## Mentorship & consulting
 
 - [ASAR](https://www.asar.social) — volunteer ecosystem
-- [Helmstead](https://helmstead.co) — Finance made simple for serious business
 
 ## Projects
 
